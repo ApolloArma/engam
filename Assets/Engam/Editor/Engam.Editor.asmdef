@@ -1,0 +1,19 @@
+{
+    "name": "Engam.Editor",
+    "rootNamespace": "Engam.EditorTools",
+    "references": [
+        "Engam.Sim",
+        "Engam.Prototype"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

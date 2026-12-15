@@ -1,0 +1,35 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+.vs/
+.vscode/
+.idea/
+*.apk
+*.aab
+*.unitypackage
+
+# Exported rig logs from play sessions
+/RigLogs/
+
+# Test bench output (tools/SimHarness)
+/logs/
+/tools/**/bin/
+/tools/**/obj/
+!/tools/**/*.csproj
+
+.DS_Store
